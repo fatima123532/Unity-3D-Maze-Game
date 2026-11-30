@@ -9,5 +9,10 @@
 [Mm]emoryCaptures/
 [Rr]ecordings/
 .vs/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+.vsconfig
 .DS_Store
 Thumbs.db
